@@ -1,0 +1,16 @@
+/* The app's own tokens, plus the classes that only the stories use. */
+@import '../src/theme.css';
+@source '../src/**/*.stories.tsx';
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+/* The frame of a component in a documentation page is white in Storybook, in dark mode too. */
+.docs-story {
+  background: var(--paper);
+}

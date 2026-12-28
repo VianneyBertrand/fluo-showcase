@@ -1,0 +1,326 @@
+/* The design tokens of the new Fluo: the only file where a colour or a size is written by hand (test/web-rules.test.js).
+   Tailwind's own values are switched off (--*: initial), so a class such as text-red-500 does not exist here.
+   Source: https://tailwindcss.com/docs/theme#using-a-custom-theme
+   The colours: light first, then dark (light-dark() follows color-scheme). */
+@import 'tailwindcss';
+@source not './**/*.test.*';
+@source not './**/*.stories.*';
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#ffffff, #191918);
+  --desk: light-dark(#f6f6f3, #121211);
+  --soft: light-dark(#f3f3ef, #222221);
+  --ink: light-dark(#1b1b18, #ecece6);
+  --muted: light-dark(#6c6c64, #9d9d94);
+  --faint: light-dark(#a3a39a, #6d6d66);
+  --rule: light-dark(#e9e9e4, #2c2c2a);
+  --rule-strong: light-dark(#d5d5ce, #3d3d3a);
+  --hover: light-dark(rgba(27, 27, 24, 0.05), rgba(236, 236, 230, 0.06));
+  --press: light-dark(rgba(27, 27, 24, 0.09), rgba(236, 236, 230, 0.11));
+  --learned: light-dark(#1e7a52, #63c69b);
+  --danger: light-dark(#b3261e, #f2877f);
+  /* The highlighter: what is not known yet, and nothing else. The text on it stays dark in both modes. */
+  --fluo: light-dark(#f4f03c, #ece83a);
+  --fluo-ink: #1b1b18;
+}
+
+@theme inline {
+  --*: initial;
+
+  /* 641px: a phone is 640px wide at most. */
+  --breakpoint-sm: 641px;
+  --breakpoint-lg: 1101px;
+  --spacing: 4px;
+
+  --color-paper: var(--paper);
+  --color-desk: var(--desk);
+  --color-soft: var(--soft);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-hover: var(--hover);
+  --color-press: var(--press);
+  --color-learned: var(--learned);
+  --color-danger: var(--danger);
+  --color-fluo: var(--fluo);
+  --color-fluo-ink: var(--fluo-ink);
+  --color-transparent: transparent;
+
+  /* English is set in the serif, everything the app says in the sans. */
+  --font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+  --font-phonetic: system-ui, 'Segoe UI', 'Noto Sans', sans-serif;
+
+  /* Seven sizes, chosen by Vianney by eye on 27/12/2026, in place of 25. Never one more without asking him. */
+  --text-caption: 12px;
+  --text-caption--line-height: 1.5;
+  --text-body: 14px;
+  --text-body--line-height: 1.5;
+  --text-lead: 16px;
+  --text-lead--line-height: 1.5;
+  --text-reading: 20px;
+  --text-reading--line-height: 1.4;
+  --text-title: 24px;
+  --text-title--line-height: 1.2;
+  --text-title--letter-spacing: -0.02em;
+  --text-headline: 32px;
+  --text-headline--line-height: 1.15;
+  --text-headline--letter-spacing: -0.02em;
+  --text-display: 44px;
+  --text-display--line-height: 1.1;
+  --text-display--letter-spacing: -0.03em;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-title: 650;
+
+  --tracking-tight: -0.045em;
+  --tracking-wide: 0.04em;
+
+  --radius-tag: 5px;
+  --radius-control: 7px;
+  --radius-button: 9px;
+  --radius-card: 12px;
+  --radius-sheet: 16px;
+  --radius-full: 999px;
+
+  /* Lifts the choice taken in a segmented control. */
+  --shadow-control: 0 0 0 1px var(--rule-strong), 0 1px 2px light-dark(rgba(27, 27, 24, 0.08), rgba(0, 0, 0, 0.4));
+  --shadow-card: 0 1px 2px light-dark(rgba(27, 27, 24, 0.06), rgba(0, 0, 0, 0.4)), 0 12px 32px light-dark(rgba(27, 27, 24, 0.14), rgba(0, 0, 0, 0.5));
+
+  /* From this width, the column holds a name on its left and two columns of words. */
+  --container-wide: 700px;
+
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: ease;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-body text-ink antialiased;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+/* A long press is the app's own: the phone brings no menu of its own. */
+@utility no-callout {
+  -webkit-touch-callout: none;
+}
+
+/* One stroke of the marker behind a word: slanted ends, never a plain rectangle. For one line only. */
+@utility stroke {
+  position: relative;
+  z-index: 0;
+  white-space: nowrap;
+
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0.1em -0.3em 0.04em;
+    background: var(--fluo);
+    border-radius: 0.14em 0.42em 0.2em 0.46em / 0.4em 0.2em 0.5em 0.24em;
+    transform: skewX(-9deg) rotate(-0.7deg);
+    transform-origin: 0 50%;
+  }
+}
+
+/* With stroke, on English: the serif fills the whole height of its line, so the stroke reaches past it, or the tails of the
+   letters are lost in the dark. */
+@utility stroke-serif {
+  &::before {
+    inset: -0.08em -0.3em -0.2em;
+  }
+}
+
+/* The marker over several lines: a band of colour that follows the text. */
+@utility band {
+  margin: 0 -0.2em;
+  padding: 0.05em 0.2em 0.07em;
+  border-radius: 3px;
+  background: linear-gradient(var(--fluo), var(--fluo)) no-repeat 0 0 / 100% 100%;
+  box-decoration-break: clone;
+}
+
+/* With stroke, around the logo: a wider, more slanted stroke. */
+@utility stroke-logo {
+  &::before {
+    inset: 0.02em -0.26em -0.06em -0.22em;
+    transform: skewX(-11deg) rotate(-2deg);
+  }
+}
+
+/* A line under a sticky head, across the whole screen and not only the column. */
+@utility rule-bleed {
+  &::after {
+    content: '';
+    position: absolute;
+    inset: auto -100vw -1px;
+    height: 1px;
+    background: var(--rule);
+  }
+}
+
+/* The bar of screens of a phone, above the home indicator. */
+@utility bar-safe {
+  padding-bottom: calc(6px + env(safe-area-inset-bottom));
+}
+
+/* The end of a screen on a phone: room for the bar of screens, or for the card of a word when it is taller (--sheet:
+   its height, set while it is open). */
+@utility sheet-room {
+  padding-bottom: max(var(--sheet, 0px), calc(96px + env(safe-area-inset-bottom)));
+}
+
+/* The end of an exercise on a phone, where the bar of screens is gone: room for the card of a word only. */
+@utility sheet-only-room {
+  padding-bottom: var(--sheet, 0px);
+}
+
+/* The words of a page to sweep: as many columns as fit. */
+@utility word-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 8px;
+
+  @media (min-width: 641px) {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
+
+/* A row that is drawn (a band of words, a list of phrases): its name, its drawing, its way in and its figures. Narrow:
+   one under the other. Wide: the name on the left, the drawing in the middle, the rest on the right. */
+@utility row-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'name go' 'page page' 'figs more' 'detail detail';
+  column-gap: 16px;
+  align-items: center;
+
+  @container (min-width: 700px) {
+    grid-template-columns: 128px minmax(0, 1fr) 168px;
+    grid-template-areas: 'name page go' 'name page figs' 'name page more' '. detail detail';
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: 24px;
+    align-items: start;
+  }
+}
+
+@utility row-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'name name' 'page page' 'figs go';
+  column-gap: 16px;
+  align-items: center;
+
+  @container (min-width: 700px) {
+    grid-template-columns: 248px minmax(0, 1fr) 168px;
+    grid-template-areas: 'name page go' 'name page figs';
+    grid-template-rows: auto 1fr;
+    column-gap: 24px;
+    align-items: start;
+  }
+}
+
+/* One line per list, for the long index of the frames: its name, a few dashes, its figures. */
+@utility row-compact {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  grid-template-areas: 'name name' 'page figs';
+  column-gap: 12px;
+  align-items: center;
+
+  @container (min-width: 700px) {
+    grid-template-columns: minmax(0, 1fr) 72px 176px;
+    grid-template-areas: 'name page figs';
+    column-gap: 24px;
+  }
+}
+
+@utility area-name {
+  grid-area: name;
+}
+@utility area-page {
+  grid-area: page;
+}
+@utility area-go {
+  grid-area: go;
+}
+@utility area-figs {
+  grid-area: figs;
+}
+@utility area-more {
+  grid-area: more;
+}
+@utility area-detail {
+  grid-area: detail;
+}
+
+/* A stroke just made is drawn from left to right, once. Not named stroke-…: cn() would take it for a stroke colour and
+   drop the others. */
+@utility drawn-once {
+  &::before {
+    animation: draw-stroke 260ms ease-out;
+  }
+}
+
+/* The same for a band of colour over several lines. */
+@utility band-drawn {
+  animation: draw-band 260ms ease-out;
+}
+
+@keyframes draw-band {
+  from {
+    background-size: 0% 100%;
+  }
+}
+
+@keyframes draw-stroke {
+  from {
+    transform: skewX(-9deg) rotate(-0.7deg) scaleX(0);
+  }
+}
+
+/* The card of a word as a sheet: the bottom half of the screen at most, the list behind stays in use. */
+@utility sheet-half {
+  max-height: 50dvh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Just above the bar of screens of a phone. */
+@utility above-bar {
+  bottom: calc(84px + env(safe-area-inset-bottom));
+}
+
+/* The menu of the account, a popover: under its button on a phone, beside the rail, above its button in the sidebar. */
+@utility account-place {
+  inset: 52px 16px auto auto;
+
+  @media (min-width: 641px) {
+    inset: auto auto 12px 72px;
+  }
+
+  @media (min-width: 1101px) {
+    inset: auto auto 54px 12px;
+  }
+}

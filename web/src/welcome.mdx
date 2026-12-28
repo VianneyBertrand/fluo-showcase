@@ -1,0 +1,31 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Welcome" />
+
+# Fluo design system
+
+[Fluo](https://fluo.day) is an English app for French speakers: you highlight the words and phrases you do not know, and
+you only work on those. This catalogue holds the pieces of its interface, built with React, TypeScript and Tailwind.
+
+## Principles
+
+1. **Yellow means one thing: what you do not know yet.** A word, a phrase, a number of gaps. Nothing else is yellow,
+   apart from the logo.
+2. **English is set in a serif, the app speaks in a sans serif.** You see at once what there is to learn.
+3. **One filled button per screen:** the next thing to do.
+4. **French and English, light and dark, phone and computer.** Every component works in all of them.
+
+## Using a component
+
+- Look here before making a new one: **Components** shows each piece in each of its states.
+- Colours, text sizes and corners are named once, in `web/src/theme.css`. A value written by hand in a component is refused
+  by the checks.
+- A new component comes with its stories. Each story is opened on phone and computer, in both modes and both languages,
+  and checked for accessibility (axe) before the change is accepted.
+- The language and light or dark switches are in the toolbar above.
+
+## The pages
+
+- **Foundations:** colours, text sizes, spacing.
+- **Components:** buttons, the word card, answer choices, navigation.
+- **Screens:** whole screens, on a few real words. No word or translation here is made up.

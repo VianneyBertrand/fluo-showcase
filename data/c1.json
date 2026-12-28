@@ -1,0 +1,1321 @@
+{
+  "level": "c1",
+  "skills": [
+    {
+      "id": "grammar",
+      "fr": "Grammaire",
+      "en": "Grammar"
+    },
+    {
+      "id": "vocabulary",
+      "fr": "Vocabulaire",
+      "en": "Vocabulary"
+    }
+  ],
+  "rules": [
+    {
+      "id": "inversion",
+      "skill": "grammar",
+      "title": {
+        "fr": "Inversion",
+        "en": "Inversion"
+      },
+      "about": "Had I known…, Not only did…, Never have I…",
+      "questions": [
+        {
+          "id": "inversion-1",
+          "prompt": "___ I known about the deadline, I would have started earlier.",
+          "options": [
+            "If",
+            "Would",
+            "Did",
+            "Had"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Had + subject replaces “if” in the third conditional: Had I known = If I had known. Formal, and common in tests.",
+            "fr": "Had + sujet remplace « if » au conditionnel passé : Had I known = If I had known. Registre soutenu, fréquent dans les tests."
+          },
+          "examples": [
+            "Had I known you were coming, I would have waited.",
+            "Had we left earlier, we wouldn't have missed the train."
+          ]
+        },
+        {
+          "id": "inversion-2",
+          "prompt": "Not only ___ better, it also loaded faster.",
+          "options": [
+            "the redesign looked",
+            "the redesign did look",
+            "did the redesign look",
+            "looked the redesign"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "When “not only” starts the sentence, the auxiliary comes before the subject: not only did + subject + verb.",
+            "fr": "« Not only » en tête de phrase impose l'inversion avec l'auxiliaire : did + sujet + verbe."
+          },
+          "examples": [
+            "Not only does it save time, but it also reduces errors.",
+            "Not only is it cheaper, it's also faster."
+          ]
+        },
+        {
+          "id": "inversion-3",
+          "prompt": "Never ___ such a clear explanation of the problem.",
+          "options": [
+            "have I heard",
+            "I have heard",
+            "I heard",
+            "heard I"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Never, rarely and seldom at the start of a sentence trigger inversion: Never have I heard…",
+            "fr": "Never, Rarely ou Seldom en tête de phrase imposent l'inversion : Never have I heard…"
+          },
+          "examples": [
+            "Never have I seen so many people at a meetup.",
+            "Rarely do we get feedback this detailed."
+          ]
+        },
+        {
+          "id": "inversion-4",
+          "prompt": "No sooner ___ the meeting started than the power went out.",
+          "options": [
+            "has",
+            "had",
+            "was",
+            "did"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "No sooner had + subject + past participle… than… means “as soon as”. Always had, and always than, never when.",
+            "fr": "No sooner had + sujet + participe… than… : « à peine… que ». Toujours had, et than, jamais when."
+          },
+          "examples": [
+            "No sooner had I sat down than the phone rang.",
+            "No sooner had we launched than the first complaints arrived."
+          ]
+        },
+        {
+          "id": "inversion-5",
+          "prompt": "___ you need any further information, please contact me.",
+          "options": [
+            "Would",
+            "Should",
+            "Had",
+            "Did"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Should + subject = If + subject, for something that may happen: Should you need = If you need. Very common in professional emails.",
+            "fr": "Should + sujet = If + sujet, pour une éventualité : Should you need = If you need. Courant dans les mails professionnels."
+          },
+          "examples": [
+            "Should you have any questions, please let me know.",
+            "Should anything change, I'll keep you posted."
+          ]
+        },
+        {
+          "id": "inversion-6",
+          "prompt": "Little ___ that the project would be cancelled a week later.",
+          "options": [
+            "we knew",
+            "knew we",
+            "we did know",
+            "did we know"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "“Little” at the start, meaning “not at all”, triggers inversion: Little did we know = We had no idea.",
+            "fr": "Little en tête, au sens de « pas du tout », impose l'inversion : Little did we know = We had no idea."
+          },
+          "examples": [
+            "Little did I know that this job would change my life.",
+            "Little did they realize how hard it would be."
+          ]
+        },
+        {
+          "id": "inversion-7",
+          "prompt": "Only after the launch ___ how many bugs there were.",
+          "options": [
+            "we realized",
+            "did we realize",
+            "realized we",
+            "we did realize"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "With Only after, Only then or Only when at the start, the inversion goes in the main clause: Only after the launch did we realize…",
+            "fr": "Avec Only after, Only then ou Only when en tête, l'inversion porte sur la proposition principale : Only after the launch did we realize…"
+          },
+          "examples": [
+            "Only then did I understand what she meant.",
+            "Only when you try it do you see the difference."
+          ]
+        },
+        {
+          "id": "inversion-8",
+          "prompt": "___ it not for her experience, the team would be lost.",
+          "options": [
+            "Had",
+            "Were",
+            "Was",
+            "Should"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Were it not for… = If it weren't for… (“without…”). Always were, even with it. In the past: Had it not been for…",
+            "fr": "Were it not for… = If it weren't for… (« sans… ») ; toujours were, même avec it. Au passé : Had it not been for…"
+          },
+          "examples": [
+            "Were it not for the deadline, I'd take a few days off.",
+            "Had it not been for her, we would have given up."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjunctive",
+      "skill": "grammar",
+      "title": {
+        "fr": "Subjonctif et irréel",
+        "en": "Subjunctive and unreal past"
+      },
+      "about": "It's high time we…, I'd rather you…, I wish I had…",
+      "questions": [
+        {
+          "id": "subjunctive-1",
+          "prompt": "The client insisted that the logo ___ bigger.",
+          "options": [
+            "is",
+            "be",
+            "will be",
+            "was being"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "After insist, demand, recommend or suggest + that, use the base form, with no -s and no “is”: that the logo be bigger.",
+            "fr": "Après insist, demand, recommend ou suggest + that : la base verbale, sans -s ni « is » : that the logo be bigger."
+          },
+          "examples": [
+            "They insisted that he be present at the meeting.",
+            "The board demanded that the report be rewritten."
+          ]
+        },
+        {
+          "id": "subjunctive-2",
+          "prompt": "It's high time we ___ this feature.",
+          "options": [
+            "ship",
+            "will ship",
+            "have shipped",
+            "shipped"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "It's (high) time + subject + past simple: the past tense says it should already have happened.",
+            "fr": "It's (high) time + sujet + prétérit : le prétérit dit que la chose aurait déjà dû arriver."
+          },
+          "examples": [
+            "It's time we went home.",
+            "It's high time you learned to say no."
+          ]
+        },
+        {
+          "id": "subjunctive-3",
+          "prompt": "I'd rather you ___ the file with anyone yet.",
+          "options": [
+            "don't share",
+            "didn't share",
+            "not share",
+            "won't share"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "I'd rather + another subject + past simple: I'd rather you didn't… With the same subject: I'd rather not share it.",
+            "fr": "I'd rather + un autre sujet + prétérit : I'd rather you didn't… (« je préférerais que tu ne… pas »). Avec le même sujet : I'd rather not share it."
+          },
+          "examples": [
+            "I'd rather you didn't tell anyone yet.",
+            "I'd rather we met in person."
+          ]
+        },
+        {
+          "id": "subjunctive-4",
+          "prompt": "He talks about the product as if he ___ it himself, but he only joined last month.",
+          "options": [
+            "had designed",
+            "designs",
+            "has designed",
+            "would design"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "As if + a past tense describes something unreal. He didn't design it, hence the past perfect: as if he had designed it.",
+            "fr": "As if + temps du passé : l'irréel. Il ne l'a pas conçu, d'où le plus-que-parfait : as if he had designed it."
+          },
+          "examples": [
+            "She acts as if she owned the place.",
+            "He looked as if he had seen a ghost."
+          ]
+        },
+        {
+          "id": "subjunctive-5",
+          "prompt": "I wish I ___ more time to prepare for yesterday's interview.",
+          "options": [
+            "have",
+            "had had",
+            "had",
+            "would have"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "A regret about the past: I wish + past perfect (had had). A regret about the present: I wish I had more time.",
+            "fr": "Regret sur le passé : I wish + plus-que-parfait (had had). Regret sur le présent : I wish I had more time."
+          },
+          "examples": [
+            "I wish I had known that sooner.",
+            "I wish I hadn't said that."
+          ]
+        },
+        {
+          "id": "subjunctive-6",
+          "prompt": "If only you ___ me earlier! Now it's too late.",
+          "options": [
+            "had told",
+            "told",
+            "would tell",
+            "tell"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "If only + past perfect for a regret about the past: “if only you had told me”.",
+            "fr": "If only + plus-que-parfait pour un regret sur le passé : « si seulement tu me l'avais dit »."
+          },
+          "examples": [
+            "If only I had saved the file!",
+            "If only you had asked me first."
+          ]
+        },
+        {
+          "id": "subjunctive-7",
+          "prompt": "She suggested that he ___ for the senior position.",
+          "options": [
+            "applies",
+            "apply",
+            "applying",
+            "to apply"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Suggest that + base form: that he apply. “She suggested him to apply” is a common mistake for French speakers.",
+            "fr": "Suggest that + base verbale : that he apply. « She suggested him to apply » est une faute fréquente chez les francophones."
+          },
+          "examples": [
+            "He suggested that she contact HR directly.",
+            "I'd suggest that everyone bring a laptop."
+          ]
+        },
+        {
+          "id": "subjunctive-8",
+          "prompt": "The doctor recommended that she ___ a few days off.",
+          "options": [
+            "takes",
+            "taking",
+            "to take",
+            "take"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Recommend that + base form: that she take (you can also say that she should take). “That she takes” doesn't work after a verb in the past.",
+            "fr": "Recommend that + base verbale : that she take (on dit aussi that she should take). « That she takes » ne va pas après un verbe au passé."
+          },
+          "examples": [
+            "The doctor recommended that he rest for a week.",
+            "We recommend that each user change their password."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditionals",
+      "skill": "grammar",
+      "title": {
+        "fr": "Conditionnels",
+        "en": "Conditionals"
+      },
+      "about": "If I had…, I would be…, But for…, Unless…",
+      "questions": [
+        {
+          "id": "conditionals-1",
+          "prompt": "If I had accepted the offer, I ___ a manager now.",
+          "options": [
+            "would have been",
+            "would be",
+            "will be",
+            "had been"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Mixed conditional: a past condition (had accepted) with a present result (now): would + base form.",
+            "fr": "Conditionnel mixte : une condition passée (had accepted), une conséquence présente (now) : would + base verbale."
+          },
+          "examples": [
+            "If I had studied law, I would be a lawyer now.",
+            "If we had left on time, we would be there by now."
+          ]
+        },
+        {
+          "id": "conditionals-2",
+          "prompt": "If she ___ so shy, she would have spoken up in the meeting.",
+          "options": [
+            "isn't",
+            "weren't",
+            "won't be",
+            "hasn't been"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "The other mixed conditional: a present trait (she is shy) with a past result (would have spoken). In formal English, were for every person.",
+            "fr": "L'autre conditionnel mixte : un trait présent (elle est timide) et une conséquence passée (would have spoken). En anglais soutenu, were à toutes les personnes."
+          },
+          "examples": [
+            "If I weren't so busy, I would have called you.",
+            "If he were more organized, he wouldn't have missed the deadline."
+          ]
+        },
+        {
+          "id": "conditionals-3",
+          "prompt": "If we ___ the bug earlier, we wouldn't have lost the client.",
+          "options": [
+            "found",
+            "had found",
+            "have found",
+            "would have found"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Third conditional: if + past perfect, then would have + past participle. Never would in the if part.",
+            "fr": "Conditionnel passé : if + plus-que-parfait, puis would have + participe. Jamais would dans la partie en if."
+          },
+          "examples": [
+            "If I had seen the message, I would have replied.",
+            "If they had asked, we would have helped."
+          ]
+        },
+        {
+          "id": "conditionals-4",
+          "prompt": "You won't get the job ___ you improve your portfolio.",
+          "options": [
+            "unless",
+            "if",
+            "provided",
+            "in case"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Unless = if… not: unless you improve = if you don't improve.",
+            "fr": "Unless = if… not, « à moins que » : unless you improve = if you don't improve."
+          },
+          "examples": [
+            "I'll be there at nine unless the train is late.",
+            "Don't call me unless it's urgent."
+          ]
+        },
+        {
+          "id": "conditionals-5",
+          "prompt": "___ your help, we would have missed the deadline.",
+          "options": [
+            "Unless",
+            "Despite",
+            "But for",
+            "Except"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "But for + noun = without: But for your help = If it hadn't been for your help. Formal; in speech, people say without your help.",
+            "fr": "But for + nom = sans : But for your help = If it hadn't been for your help. Soutenu ; à l'oral, on dit plutôt without your help."
+          },
+          "examples": [
+            "But for the rain, it would have been a perfect day.",
+            "Without your help, I couldn't have done it."
+          ]
+        },
+        {
+          "id": "conditionals-6",
+          "prompt": "___ you lost your job tomorrow, what would you do?",
+          "options": [
+            "Even",
+            "Unless",
+            "Provided",
+            "Supposing"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Supposing (or Suppose) = “imagine that”, for a hypothesis: Supposing you lost… what would you do?",
+            "fr": "Supposing (ou Suppose) = « imaginons que », pour une hypothèse : Supposing you lost… what would you do?"
+          },
+          "examples": [
+            "Suppose they say no, what's our plan B?",
+            "Supposing you won the lottery, would you stop working?"
+          ]
+        },
+        {
+          "id": "conditionals-7",
+          "prompt": "If the client ___ to cancel, we would lose a third of our revenue.",
+          "options": [
+            "is",
+            "will",
+            "would",
+            "were"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "If + subject + were to + verb: an unlikely hypothesis, “if ever”. More formal than if the client cancelled.",
+            "fr": "If + sujet + were to + verbe : une hypothèse peu probable, « si jamais ». Plus soutenu que if the client cancelled."
+          },
+          "examples": [
+            "If you were to move abroad, where would you go?",
+            "If prices were to rise, we would lose customers."
+          ]
+        },
+        {
+          "id": "conditionals-8",
+          "prompt": "I'll call you tomorrow, ___ or not the contract is signed.",
+          "options": [
+            "if",
+            "either",
+            "unless",
+            "whether"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Whether or not = regardless of whether. If can't be followed directly by or not.",
+            "fr": "Whether or not = que… ou non. If ne se construit pas avec or not juste derrière."
+          },
+          "examples": [
+            "Whether or not you agree, the decision is final.",
+            "I'm going, whether you like it or not."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modals",
+      "skill": "grammar",
+      "title": {
+        "fr": "Modaux au passé",
+        "en": "Past modals"
+      },
+      "about": "Should have done, can't have, needn't have…",
+      "questions": [
+        {
+          "id": "modals-1",
+          "prompt": "You ___ told me about the meeting; I would have come.",
+          "options": [
+            "must have",
+            "would",
+            "should have",
+            "had"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Should have + past participle: a criticism about the past, “you ought to have”.",
+            "fr": "Should have + participe : un reproche sur le passé, « tu aurais dû »."
+          },
+          "examples": [
+            "I should have listened to you.",
+            "You shouldn't have paid for dinner!"
+          ]
+        },
+        {
+          "id": "modals-2",
+          "prompt": "He ___ the email: he was on holiday all week.",
+          "options": [
+            "mustn't have read",
+            "shouldn't have read",
+            "can't have read",
+            "needn't read"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Can't have + past participle: a negative deduction about the past, “it's impossible that he read it”. Tests expect can't have, not mustn't have.",
+            "fr": "Can't have + participe : une déduction négative sur le passé, « il n'a pas pu le lire ». C'est la forme attendue dans les tests, pas mustn't have."
+          },
+          "examples": [
+            "She can't have forgotten: I reminded her this morning.",
+            "That can't have been easy."
+          ]
+        },
+        {
+          "id": "modals-3",
+          "prompt": "The lights are off. They ___ home already.",
+          "options": [
+            "must have gone",
+            "can have gone",
+            "had to go",
+            "should have gone"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Must have + past participle: an almost certain deduction about the past.",
+            "fr": "Must have + participe : une déduction presque certaine sur le passé, « ils ont dû rentrer »."
+          },
+          "examples": [
+            "You must have been exhausted after the flight.",
+            "I must have left my keys at the office."
+          ]
+        },
+        {
+          "id": "modals-4",
+          "prompt": "We ___ a taxi in the end: Paul gave us a lift.",
+          "options": [
+            "shouldn't take",
+            "needn't have taken",
+            "mustn't take",
+            "didn't need to take"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Didn't need to: it wasn't necessary, so we didn't do it. Needn't have taken would mean we took it for nothing.",
+            "fr": "Didn't need to : ce n'était pas nécessaire, et on ne l'a pas fait. Needn't have taken voudrait dire qu'on l'a pris pour rien."
+          },
+          "examples": [
+            "I didn't need to wait long: the bus came right away.",
+            "We didn't need to book; the restaurant was empty."
+          ]
+        },
+        {
+          "id": "modals-5",
+          "prompt": "I ___ so much food: only three people came.",
+          "options": [
+            "needn't cook",
+            "couldn't have cooked",
+            "mustn't have cooked",
+            "needn't have cooked"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Needn't have + past participle: we did it, and it wasn't necessary.",
+            "fr": "Needn't have + participe : on l'a fait, et ce n'était pas la peine. « Ce n'était pas la peine de cuisiner autant »."
+          },
+          "examples": [
+            "You needn't have bought me a present!",
+            "I needn't have worried: the interview went well."
+          ]
+        },
+        {
+          "id": "modals-6",
+          "prompt": "She ___ the train if she had left five minutes earlier.",
+          "options": [
+            "can catch",
+            "could catch",
+            "could have caught",
+            "must have caught"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Could have + past participle: a past possibility that didn't happen.",
+            "fr": "Could have + participe : une possibilité passée qui ne s'est pas réalisée, « elle aurait pu »."
+          },
+          "examples": [
+            "We could have won if we had played better.",
+            "It could have been much worse."
+          ]
+        },
+        {
+          "id": "modals-7",
+          "prompt": "You ___ me! I almost fell off my chair.",
+          "options": [
+            "must have warned",
+            "can't have warned",
+            "might have warned",
+            "would warn"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Might have (or could have) + past participle can also be a reproach: “you might have warned me!”",
+            "fr": "Might have (ou could have) + participe sert aussi au reproche : « tu aurais pu me prévenir ! »."
+          },
+          "examples": [
+            "You could have told me you were coming!",
+            "They might have asked before using my desk."
+          ]
+        },
+        {
+          "id": "modals-8",
+          "prompt": "After hours of searching, we ___ find the file.",
+          "options": [
+            "could",
+            "had",
+            "were able to",
+            "can"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "For a single success in the past, use was or were able to (or managed to). Could only describes a general ability: I could swim at five.",
+            "fr": "Pour une réussite ponctuelle dans le passé : was ou were able to (ou managed to). Could ne dit qu'une capacité générale : I could swim at five."
+          },
+          "examples": [
+            "Luckily, I was able to catch the last train.",
+            "We managed to fix it before the demo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collocations",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Collocations",
+        "en": "Collocations"
+      },
+      "about": "Meet a deadline, raise concerns, draw a conclusion…",
+      "questions": [
+        {
+          "id": "collocations-1",
+          "prompt": "The announcement ___ a lot of speculation about a merger.",
+          "options": [
+            "made",
+            "rose",
+            "did",
+            "sparked"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "You spark speculation (you set it off), like spark a debate or spark interest.",
+            "fr": "On dit spark speculation (déclencher des spéculations), comme spark a debate ou spark interest."
+          },
+          "examples": [
+            "The photo sparked a heated debate online.",
+            "Her talk sparked my interest in design."
+          ]
+        },
+        {
+          "id": "collocations-2",
+          "prompt": "We had to work all weekend to ___ the deadline.",
+          "options": [
+            "meet",
+            "reach",
+            "respect",
+            "hold"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Meet a deadline = finish on time. “Respect a deadline” is a word-for-word translation from French.",
+            "fr": "Meet a deadline = tenir un délai. « Respect a deadline » est un calque du français."
+          },
+          "examples": [
+            "We worked late to meet the deadline.",
+            "If we miss the deadline, the client will walk away."
+          ]
+        },
+        {
+          "id": "collocations-3",
+          "prompt": "Several users ___ concerns about privacy.",
+          "options": [
+            "grew",
+            "rose",
+            "lifted",
+            "raised"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Raise concerns = bring up worries. Raise takes an object (raise something); rise never does.",
+            "fr": "Raise concerns = soulever des inquiétudes. Raise prend un complément (raise something) ; rise n'en prend jamais."
+          },
+          "examples": [
+            "She raised a good point in the meeting.",
+            "Prices rose by 5% last year."
+          ]
+        },
+        {
+          "id": "collocations-4",
+          "prompt": "It's too early to ___ any conclusions from the test.",
+          "options": [
+            "take",
+            "make",
+            "pull",
+            "draw"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "You draw a conclusion. You also draw a distinction and draw attention to something.",
+            "fr": "Draw a conclusion = tirer une conclusion. On dit aussi draw a distinction et draw attention to."
+          },
+          "examples": [
+            "What conclusions can we draw from the survey?",
+            "I'd like to draw your attention to the second chart."
+          ]
+        },
+        {
+          "id": "collocations-5",
+          "prompt": "Please ___ in mind that the office is closed on Friday.",
+          "options": [
+            "bear",
+            "hold",
+            "take",
+            "put"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Bear in mind (or keep in mind) = remember, take into account.",
+            "fr": "Bear in mind (ou keep in mind) = garder à l'esprit."
+          },
+          "examples": [
+            "Bear in mind that prices may change.",
+            "Keep in mind that he's new to the team."
+          ]
+        },
+        {
+          "id": "collocations-6",
+          "prompt": "The new regulation could ___ a serious threat to small businesses.",
+          "options": [
+            "put",
+            "pose",
+            "make",
+            "give"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Pose a threat, a risk or a problem = represent one.",
+            "fr": "Pose a threat, a risk ou a problem = représenter une menace, un risque, un problème."
+          },
+          "examples": [
+            "The new rules pose a real risk to small shops.",
+            "Moving the deadline poses a problem for the design team."
+          ]
+        },
+        {
+          "id": "collocations-7",
+          "prompt": "After hours of discussion, the team finally ___ a consensus.",
+          "options": [
+            "reached",
+            "took",
+            "found",
+            "made"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Reach a consensus, an agreement or a decision. “Find a consensus” is a translation from French.",
+            "fr": "Reach a consensus, an agreement ou a decision. « Find a consensus » est un calque du français."
+          },
+          "examples": [
+            "We finally reached an agreement after two days.",
+            "The committee will reach a decision next week."
+          ]
+        },
+        {
+          "id": "collocations-8",
+          "prompt": "Could you ___ me a favor and check the figures?",
+          "options": [
+            "do",
+            "give",
+            "take",
+            "make"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Do someone a favor = help them. Make is for creating or producing: make a mistake, make progress.",
+            "fr": "Do someone a favor = rendre service. Make sert à fabriquer ou produire : make a mistake, make progress."
+          },
+          "examples": [
+            "Can you do me a favor and lock the door?",
+            "I made a few mistakes in the first draft."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linking",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Connecteurs",
+        "en": "Linking words"
+      },
+      "about": "Nonetheless, whereas, albeit, hence…",
+      "questions": [
+        {
+          "id": "linking-1",
+          "prompt": "The deadline is tight. ___, I think it's doable.",
+          "options": [
+            "Although",
+            "Whereas",
+            "Nonetheless",
+            "Despite"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Nonetheless (“even so”) links two sentences; at the start, it takes a comma. Although and whereas start a clause in the same sentence; despite takes a noun.",
+            "fr": "Nonetheless (néanmoins) relie deux phrases ; en tête, suivi d'une virgule. Although et whereas ouvrent une proposition dans la même phrase ; despite se construit avec un nom."
+          },
+          "examples": [
+            "The plan is risky. Nonetheless, it's worth trying.",
+            "It was expensive. Even so, we bought it."
+          ]
+        },
+        {
+          "id": "linking-2",
+          "prompt": "___ the old flow had five steps, the new one has two.",
+          "options": [
+            "However",
+            "Nevertheless",
+            "Despite",
+            "Whereas"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Whereas contrasts two facts in one sentence. However and nevertheless start a new sentence.",
+            "fr": "Whereas oppose deux faits dans la même phrase : « alors que ». However et nevertheless commencent une nouvelle phrase."
+          },
+          "examples": [
+            "I prefer tea, whereas my partner only drinks coffee.",
+            "Some users loved it, while others found it confusing."
+          ]
+        },
+        {
+          "id": "linking-3",
+          "prompt": "___ the rain, the event went ahead as planned.",
+          "options": [
+            "Although",
+            "Even though",
+            "However",
+            "Despite"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Despite + noun or -ing: despite the rain. Although and even though + subject + verb: although it rained.",
+            "fr": "Despite + nom ou -ing : despite the rain. Although et even though + sujet + verbe : although it rained."
+          },
+          "examples": [
+            "Despite being tired, she finished the presentation.",
+            "Although it was late, we kept working."
+          ]
+        },
+        {
+          "id": "linking-4",
+          "prompt": "The app is fast, ___ not perfect.",
+          "options": [
+            "despite",
+            "albeit",
+            "however",
+            "whereas"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Albeit (“although”) goes before an adjective or a short phrase: fast, albeit not perfect. Formal, typical of C1.",
+            "fr": "Albeit (bien que) se place devant un adjectif ou un groupe court : fast, albeit not perfect. Soutenu, typique du C1."
+          },
+          "examples": [
+            "It worked, albeit slowly.",
+            "She agreed, albeit reluctantly."
+          ]
+        },
+        {
+          "id": "linking-5",
+          "prompt": "Sales dropped by 20%, ___ the need for a new strategy.",
+          "options": [
+            "hence",
+            "therefore",
+            "so that",
+            "because"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Hence + noun = which is why: hence the need. Therefore must be followed by a full clause: therefore we need…",
+            "fr": "Hence + nom = d'où : hence the need. Therefore doit être suivi d'une proposition complète : therefore we need…"
+          },
+          "examples": [
+            "The data was incomplete, hence the delay.",
+            "The app kept crashing; therefore, we rebuilt it."
+          ]
+        },
+        {
+          "id": "linking-6",
+          "prompt": "You can work remotely, ___ you attend the Monday meeting.",
+          "options": [
+            "provided that",
+            "unless",
+            "in case",
+            "whereas"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Provided (that) = on condition that. Unless = if not; in case = as a precaution.",
+            "fr": "Provided (that) = à condition que. Unless = à moins que ; in case = au cas où."
+          },
+          "examples": [
+            "You can borrow my car, provided you bring it back by six.",
+            "I'll do it, as long as I get the brief by Monday."
+          ]
+        },
+        {
+          "id": "linking-7",
+          "prompt": "Take an umbrella ___ it rains.",
+          "options": [
+            "in case",
+            "unless",
+            "provided",
+            "so that"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "In case = as a precaution. It's not “if”: you take the umbrella even if it doesn't rain.",
+            "fr": "In case = au cas où, par précaution. Ce n'est pas « if » : on prend le parapluie même s'il ne pleut pas."
+          },
+          "examples": [
+            "I'll write down the address in case I forget.",
+            "Save a copy, just in case."
+          ]
+        },
+        {
+          "id": "linking-8",
+          "prompt": "He automated the reports, ___ saving the team hours every week.",
+          "options": [
+            "whereby",
+            "thereby",
+            "whereas",
+            "despite"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Thereby + -ing = “and in this way”. Whereby = by which: a system whereby users can…",
+            "fr": "Thereby + -ing = ce qui permet de, ce faisant. Whereby = par lequel : a system whereby users can…"
+          },
+          "examples": [
+            "Prices fell, thereby boosting sales.",
+            "They signed an agreement whereby both sides share the costs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "false-friends",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Faux amis",
+        "en": "False friends"
+      },
+      "about": "Eventually, actually, sensible, attend…",
+      "questions": [
+        {
+          "id": "false-friends-1",
+          "prompt": "We tried three designs and ___ chose the simplest one.",
+          "options": [
+            "eventually",
+            "possibly",
+            "actually",
+            "currently"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Eventually = in the end, after some time. French “éventuellement” is possibly or if necessary.",
+            "fr": "Eventually = finalement, au bout du compte. « Éventuellement » se dit possibly ou if necessary."
+          },
+          "examples": [
+            "After months of searching, she eventually found a job.",
+            "We'll possibly need more staff next year."
+          ]
+        },
+        {
+          "id": "false-friends-2",
+          "prompt": "Everyone thinks the app is new, but it ___ launched in 2019.",
+          "options": [
+            "currently",
+            "actually",
+            "eventually",
+            "presently"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Actually = in fact, really. French “actuellement” is currently or at the moment.",
+            "fr": "Actually = en fait, en réalité. « Actuellement » se dit currently ou at the moment."
+          },
+          "examples": [
+            "I thought it was free, but it's actually quite expensive.",
+            "She's currently working in Berlin."
+          ]
+        },
+        {
+          "id": "false-friends-3",
+          "prompt": "It would be ___ to back up your files before the update.",
+          "options": [
+            "sensitive",
+            "sensational",
+            "sensible",
+            "sensory"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Sensible = reasonable, wise. French “sensible” (easily hurt) is sensitive.",
+            "fr": "Sensible = raisonnable, judicieux. « Sensible » au sens d'émotif se dit sensitive."
+          },
+          "examples": [
+            "That sounds like a sensible plan.",
+            "He's very sensitive about his accent."
+          ]
+        },
+        {
+          "id": "false-friends-4",
+          "prompt": "About forty people ___ the workshop on Thursday.",
+          "options": [
+            "assisted",
+            "followed",
+            "attended",
+            "attempted"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Attend a meeting = be there. Assist = help: assist a colleague. “Followed the workshop” is a translation from French.",
+            "fr": "Attend a meeting = assister à une réunion. Assist = aider : assist a colleague. « Followed the workshop » est un calque."
+          },
+          "examples": [
+            "Will you attend the conference in March?",
+            "She assisted the manager with the hiring."
+          ]
+        },
+        {
+          "id": "false-friends-5",
+          "prompt": "I bought the book at a small ___ near the station.",
+          "options": [
+            "library",
+            "librarian",
+            "bookcase",
+            "bookstore"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "French “librairie” is a bookstore (or bookshop). A library is where you borrow books.",
+            "fr": "Une librairie = a bookstore (ou bookshop). A library est une bibliothèque, où l'on emprunte des livres."
+          },
+          "examples": [
+            "There's a great bookstore near my office.",
+            "You can borrow it from the library for free."
+          ]
+        },
+        {
+          "id": "false-friends-6",
+          "prompt": "I need to ___ this report before Friday.",
+          "options": [
+            "achieve",
+            "accomplish",
+            "finish",
+            "realize"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "French “achever” is finish or complete. Achieve means reach or succeed in: achieve a goal.",
+            "fr": "Achever = finish ou complete. Achieve = atteindre, réussir : achieve a goal."
+          },
+          "examples": [
+            "I'll finish the slides tonight.",
+            "She achieved all her goals this year."
+          ]
+        },
+        {
+          "id": "false-friends-7",
+          "prompt": "When I told him my father was ill, he was very ___ and gave me a few days off.",
+          "options": [
+            "sympathic",
+            "nice-looking",
+            "sympathetic",
+            "funny"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Sympathetic = understanding, caring. French “sympathique” is nice or friendly; “sympathic” doesn't exist.",
+            "fr": "Sympathetic = compatissant, à l'écoute. « Sympathique » se dit nice ou friendly ; « sympathic » n'existe pas."
+          },
+          "examples": [
+            "My manager was very sympathetic when my son was sick.",
+            "Your new colleagues seem really nice."
+          ]
+        },
+        {
+          "id": "false-friends-8",
+          "prompt": "If you can't come, please ___ me know by Friday.",
+          "options": [
+            "let",
+            "make",
+            "prevent",
+            "inform"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "French “prévenir quelqu'un” is let someone know (or tell). Prevent means stop something from happening: prevent an accident.",
+            "fr": "Prévenir quelqu'un = let someone know (ou tell). Prevent veut dire empêcher : prevent an accident."
+          },
+          "examples": [
+            "Let me know when you arrive.",
+            "Regular backups prevent data loss."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Verbes à particule",
+        "en": "Phrasal verbs"
+      },
+      "about": "Come up with, put off, carry out, turn down…",
+      "questions": [
+        {
+          "id": "phrasal-verbs-1",
+          "prompt": "We need to ___ a better name for the app.",
+          "options": [
+            "come up with",
+            "come out of",
+            "come down to",
+            "come across as"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Come up with = think of (an idea, a solution).",
+            "fr": "Come up with = trouver, imaginer (une idée, une solution)."
+          },
+          "examples": [
+            "She came up with a great idea for the logo.",
+            "We need to come up with a plan B."
+          ]
+        },
+        {
+          "id": "phrasal-verbs-2",
+          "prompt": "The meeting has been ___ until next week.",
+          "options": [
+            "put off",
+            "put out",
+            "put up",
+            "put on"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Put off = postpone. Put out = extinguish; put up with = tolerate.",
+            "fr": "Put off = reporter, repousser. Put out = éteindre ; put up with = supporter."
+          },
+          "examples": [
+            "Stop putting off your tax return!",
+            "I can't put up with this noise any longer."
+          ]
+        },
+        {
+          "id": "phrasal-verbs-3",
+          "prompt": "The survey was ___ by an independent agency.",
+          "options": [
+            "carried on",
+            "carried away",
+            "carried out",
+            "carried over"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Carry out = do, conduct (a study, a test). Carry on = continue.",
+            "fr": "Carry out = réaliser, mener (une étude, un test). Carry on = continuer."
+          },
+          "examples": [
+            "We carried out twenty user interviews.",
+            "Carry on, I didn't mean to interrupt."
+          ]
+        },
+        {
+          "id": "phrasal-verbs-4",
+          "prompt": "She ___ the offer because the salary was too low.",
+          "options": [
+            "turned up",
+            "turned over",
+            "turned down",
+            "turned off"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Turn down = refuse (an offer, an invitation). Turn up = arrive, show up.",
+            "fr": "Turn down = refuser (une offre, une invitation). Turn up = arriver, se pointer."
+          },
+          "examples": [
+            "He turned down three job offers.",
+            "Only half the guests turned up."
+          ]
+        },
+        {
+          "id": "phrasal-verbs-5",
+          "prompt": "I'll ___ the problem and get back to you tomorrow.",
+          "options": [
+            "look after",
+            "look up to",
+            "look into",
+            "look forward to"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Look into = examine, investigate. Look after = take care of; look up to = admire.",
+            "fr": "Look into = examiner, se pencher sur. Look after = s'occuper de ; look up to = admirer."
+          },
+          "examples": [
+            "I'll look into it and get back to you.",
+            "Who's looking after the kids tonight?"
+          ]
+        },
+        {
+          "id": "phrasal-verbs-6",
+          "prompt": "We still need to ___ a few details before signing.",
+          "options": [
+            "figure up",
+            "iron out",
+            "smooth in",
+            "work up"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Iron out = resolve (details, difficulties). You can also say work out.",
+            "fr": "Iron out = régler, aplanir (des détails, des difficultés). On dit aussi work out."
+          },
+          "examples": [
+            "We still have a few issues to iron out.",
+            "Let's work out the details tomorrow."
+          ]
+        },
+        {
+          "id": "phrasal-verbs-7",
+          "prompt": "The old version will be ___ out by the end of the year.",
+          "options": [
+            "pulled",
+            "faded",
+            "passed",
+            "phased"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Phase out = gradually stop using. The opposite is phase in.",
+            "fr": "Phase out = supprimer progressivement. Le contraire : phase in."
+          },
+          "examples": [
+            "The company is phasing out paper invoices.",
+            "The new rules will be phased in over two years."
+          ]
+        },
+        {
+          "id": "phrasal-verbs-8",
+          "prompt": "It all ___ down to one question: will people pay for it?",
+          "options": [
+            "goes",
+            "gets",
+            "comes",
+            "puts"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "It comes down to = it mainly depends on. Get down to = start working seriously.",
+            "fr": "It comes down to = tout se résume à. Get down to = s'y mettre."
+          },
+          "examples": [
+            "In the end, it comes down to money.",
+            "Let's get down to business."
+          ]
+        }
+      ]
+    }
+  ]
+}

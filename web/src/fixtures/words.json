@@ -1,0 +1,463 @@
+{
+  "afraid": {
+    "word": "afraid",
+    "ipa": "/əˈfreɪd/",
+    "rank": 374,
+    "natures": [
+      {
+        "nature": "adjectif",
+        "fr": "effrayé, qui a peur",
+        "sense": "feeling fear",
+        "syn": [
+          "fearful"
+        ],
+        "ant": [
+          "brave",
+          "fearless",
+          "bold"
+        ]
+      }
+    ],
+    "senses": [
+      {
+        "fr": "effrayé",
+        "sense": "impressed with fear or apprehension; in fear; apprehensive"
+      }
+    ],
+    "synonyms": {
+      "syn": [
+        "fearful"
+      ]
+    },
+    "examples": [
+      {
+        "en": "The girl was afraid to jump down from the roof.",
+        "fr": "La fille avait peur de sauter du toit.",
+        "source": "tatoeba #46653",
+        "at": [
+          13,
+          19
+        ],
+        "meaning": "avoir peur"
+      },
+      {
+        "en": "I like the new guy. He's not afraid to take on challenging work.",
+        "fr": "J'apprécie le nouveau. Il ne craint pas de s'attaquer à des tâches difficiles.",
+        "source": "tatoeba #242322",
+        "at": [
+          29,
+          35
+        ],
+        "meaning": "avoir peur"
+      },
+      {
+        "en": "I'm afraid we must go if we want to get home before dark.",
+        "fr": "Je crains que nous devions y aller si nous voulons rentrer à la maison avant la nuit.",
+        "source": "tatoeba #5853215",
+        "at": [
+          4,
+          10
+        ],
+        "meaning": "je crains que"
+      },
+      {
+        "en": "I'm afraid I can't stay long.",
+        "fr": "Je ne peux malheureusement pas rester plus longtemps.",
+        "source": "tatoeba #10724872",
+        "at": [
+          4,
+          10
+        ],
+        "meaning": "je crains que"
+      }
+    ]
+  },
+  "awake": {
+    "word": "awake",
+    "ipa": "/əˈweɪk/",
+    "rank": 1665,
+    "natures": [
+      {
+        "nature": "adjectif",
+        "fr": "réveillé, éveillé",
+        "sense": "not asleep",
+        "syn": [
+          "conscious",
+          "alert"
+        ],
+        "ant": [
+          "asleep"
+        ]
+      },
+      {
+        "nature": "verbe",
+        "fr": "se réveiller, réveiller",
+        "sense": "to wake up or wake someone",
+        "syn": [
+          "wake",
+          "awaken",
+          "rouse"
+        ],
+        "ant": []
+      }
+    ],
+    "senses": [
+      {
+        "fr": "éveillé, réveillé",
+        "sense": "conscious"
+      },
+      {
+        "fr": "réveiller, éveiller",
+        "sense": "to cause someone to stop sleeping"
+      },
+      {
+        "fr": "se réveiller",
+        "sense": "to gain consciousness"
+      }
+    ],
+    "synonyms": {
+      "syn": [
+        "conscious"
+      ],
+      "ant": [
+        "asleep",
+        "unconscious"
+      ],
+      "other": [
+        {
+          "fr": "se réveiller",
+          "syn": [
+            "awaken"
+          ]
+        }
+      ]
+    },
+    "forms": {
+      "verbe": [
+        [
+          "Passé",
+          [
+            "awoke"
+          ]
+        ],
+        [
+          "Participe",
+          [
+            "awoken"
+          ]
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "It's a wonder they're still awake.",
+        "fr": "C'est un miracle qu'ils soient toujours éveillés.",
+        "at": [
+          28,
+          33
+        ],
+        "source": "tatoeba #682466",
+        "line": 0
+      },
+      {
+        "en": "I awoke one morning to find myself famous.",
+        "fr": "Un beau matin, je me suis réveillé célèbre.",
+        "source": "tatoeba #67194",
+        "at": [
+          2,
+          7
+        ],
+        "line": 1
+      },
+      {
+        "en": "I've been awake nearly all the night.",
+        "fr": "Je suis resté éveillé presque toute la nuit.",
+        "at": [
+          10,
+          15
+        ],
+        "source": "tatoeba #2359052",
+        "line": 0
+      },
+      {
+        "en": "She lay awake for hours thinking about him.",
+        "fr": "Elle reposa éveillée pendant des heures, à penser à lui.",
+        "at": [
+          8,
+          13
+        ],
+        "source": "tatoeba #887269",
+        "line": 0
+      },
+      {
+        "en": "I didn't know you were awake.",
+        "fr": "J'ignorais que tu étais éveillé.",
+        "at": [
+          23,
+          28
+        ],
+        "source": "tatoeba #3651434",
+        "line": 0
+      }
+    ]
+  },
+  "abolish": {
+    "word": "abolish",
+    "ipa": "/əˈbɑlɪʃ/",
+    "written": true,
+    "natures": [
+      {
+        "nature": "verbe",
+        "fr": "abolir, supprimer",
+        "sense": "to officially end a law or system",
+        "syn": [
+          "eliminate",
+          "scrap",
+          "repeal",
+          "end"
+        ],
+        "ant": [
+          "establish",
+          "introduce"
+        ]
+      }
+    ],
+    "senses": [
+      {
+        "fr": "abolir, supprimer",
+        "sense": "to end a law, system, institution, custom or practice"
+      },
+      {
+        "fr": "détruire",
+        "sense": "to destroy"
+      }
+    ],
+    "synonyms": {
+      "syn": [
+        "repeal"
+      ],
+      "ant": [
+        "establish"
+      ]
+    },
+    "examples": [
+      {
+        "en": "I thought that system was abolished last year.",
+        "fr": "Je pensais que ce système avait été aboli l'année dernière.",
+        "at": [
+          26,
+          35
+        ],
+        "source": "tatoeba #1961406"
+      },
+      {
+        "en": "Many revolutions have aimed to abolish the aristocracy.",
+        "fr": "De nombreuses révolutions ont eu pour but d'abolir l'aristocratie.",
+        "at": [
+          31,
+          38
+        ],
+        "source": "tatoeba #538905"
+      },
+      {
+        "en": "They decided to abolish the old restriction.",
+        "fr": "Ils ont décidé d'abolir l'ancienne restriction.",
+        "at": [
+          16,
+          23
+        ],
+        "source": "tatoeba #306472"
+      },
+      {
+        "en": "The regulation was abolished, but then it was reenacted.",
+        "fr": "La réglementation fut abolie, mais fut ensuite remise en vigueur.",
+        "at": [
+          19,
+          28
+        ],
+        "source": "tatoeba #48780"
+      },
+      {
+        "en": "Tom believes that the death penalty should be abolished.",
+        "fr": "Tom trouve que la peine de mort devrait être abolie.",
+        "at": [
+          46,
+          55
+        ],
+        "source": "tatoeba #1095778"
+      }
+    ]
+  },
+  "bereave": {
+    "word": "bereave",
+    "ipa": "/bɪˈriv/",
+    "senses": [
+      {
+        "fr": "arracher",
+        "sense": "take away someone or something important or close"
+      }
+    ],
+    "forms": {
+      "verbe": [
+        [
+          "Passé",
+          [
+            "bereft",
+            "bereaved"
+          ]
+        ],
+        [
+          "Participe",
+          [
+            "bereft"
+          ]
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "Death bereaved him of his wife.",
+        "fr": "La mort l’a privé de sa femme.",
+        "at": [
+          6,
+          14
+        ],
+        "source": "wiktionnaire"
+      },
+      {
+        "en": "The sudden accident bereaved the family of their only son.",
+        "fr": "L'accident soudain a arraché à la famille son fils unique.",
+        "at": [
+          20,
+          28
+        ],
+        "source": "claude"
+      },
+      {
+        "en": "The bereaved parents received hundreds of letters.",
+        "fr": "Les parents endeuillés ont reçu des centaines de lettres.",
+        "at": [
+          4,
+          12
+        ],
+        "source": "claude"
+      },
+      {
+        "en": "The war bereaved thousands of families.",
+        "fr": "La guerre a endeuillé des milliers de familles.",
+        "at": [
+          8,
+          16
+        ],
+        "source": "claude"
+      },
+      {
+        "en": "The bereaved widow thanked everyone for coming.",
+        "fr": "La veuve endeuillée a remercié tout le monde d'être venu.",
+        "at": [
+          4,
+          12
+        ],
+        "source": "claude"
+      }
+    ]
+  },
+  "absence": {
+    "word": "absence",
+    "ipa": "/ˈæbsəns/",
+    "natures": [
+      {
+        "nature": "nom",
+        "fr": "absence",
+        "sense": "the state of being away",
+        "syn": [],
+        "ant": [
+          "presence"
+        ]
+      },
+      {
+        "nature": "nom",
+        "fr": "manque, défaut",
+        "sense": "lack of something",
+        "syn": [
+          "lack",
+          "want"
+        ],
+        "ant": [
+          "presence"
+        ]
+      }
+    ],
+    "senses": [
+      {
+        "fr": "absence",
+        "sense": "state of being away"
+      },
+      {
+        "fr": "absence, absence du fer",
+        "sense": "fencing: lack of contact between blades"
+      },
+      {
+        "fr": "absence, manque",
+        "sense": "lack; deficiency; non-existence"
+      }
+    ],
+    "synonyms": {
+      "ant": [
+        "presence"
+      ]
+    },
+    "examples": [
+      {
+        "en": "He came to see me during my absence.",
+        "fr": "Il est venu me voir pendant mon absence.",
+        "at": [
+          28,
+          35
+        ],
+        "source": "tatoeba #298015",
+        "line": 0
+      },
+      {
+        "en": "The case was closed because of the absence of any real evidence.",
+        "fr": "L'affaire a été classée à cause d'un manque total de preuves.",
+        "source": "claude",
+        "at": [
+          35,
+          42
+        ],
+        "line": 1
+      },
+      {
+        "en": "I know the real reason for his absence.",
+        "fr": "Je connais la véritable raison de son absence.",
+        "at": [
+          31,
+          38
+        ],
+        "source": "tatoeba #260046",
+        "line": 0
+      },
+      {
+        "en": "Absence of rain caused the plants to die.",
+        "fr": "L'absence de pluie a fait mourir les plantes.",
+        "at": [
+          0,
+          7
+        ],
+        "source": "tatoeba #26911",
+        "line": 0
+      },
+      {
+        "en": "His long absences were starting to provoke suspicion.",
+        "fr": "Ses absences prolongées commencèrent à éveiller la suspicion.",
+        "at": [
+          9,
+          17
+        ],
+        "source": "tatoeba #1694011",
+        "line": 0
+      }
+    ]
+  }
+}

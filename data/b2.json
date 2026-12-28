@@ -1,0 +1,1321 @@
+{
+  "level": "b2",
+  "skills": [
+    {
+      "id": "grammar",
+      "fr": "Grammaire",
+      "en": "Grammar"
+    },
+    {
+      "id": "vocabulary",
+      "fr": "Vocabulaire",
+      "en": "Vocabulary"
+    }
+  ],
+  "rules": [
+    {
+      "id": "past",
+      "skill": "grammar",
+      "title": {
+        "fr": "Passé composé ou prétérit",
+        "en": "Present perfect or past simple"
+      },
+      "about": "I've lived here since…, I saw her yesterday, yet, ever…",
+      "questions": [
+        {
+          "id": "past-1",
+          "prompt": "I ___ in Lyon since 2019.",
+          "options": [
+            "live",
+            "lived",
+            "am living",
+            "have lived"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Since or for with a situation that is still true: present perfect. “I live here since 2019” follows the French structure.",
+            "fr": "Since ou for avec une situation toujours vraie : present perfect. « I live here since 2019 » suit la structure française."
+          },
+          "examples": [
+            "We've known each other for ten years.",
+            "She's worked here since March."
+          ]
+        },
+        {
+          "id": "past-2",
+          "prompt": "I ___ her at the conference last week.",
+          "options": [
+            "have met",
+            "meet",
+            "met",
+            "am meeting"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "A finished time (last week, yesterday, in 2020) takes the past simple, never the present perfect.",
+            "fr": "Un moment terminé (last week, yesterday, in 2020) appelle le prétérit, jamais le present perfect."
+          },
+          "examples": [
+            "I saw that movie yesterday.",
+            "They launched the app in 2021."
+          ]
+        },
+        {
+          "id": "past-3",
+          "prompt": "I haven't finished the report ___.",
+          "options": [
+            "yet",
+            "already",
+            "still",
+            "just"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Yet goes at the end of negative sentences and questions: I haven't finished yet. Already is for something done sooner than expected.",
+            "fr": "Yet se place en fin de phrase négative ou interrogative : I haven't finished yet. Already, c'est pour ce qui est fait plus tôt que prévu."
+          },
+          "examples": [
+            "Has the package arrived yet?",
+            "I've already sent the invoice."
+          ]
+        },
+        {
+          "id": "past-4",
+          "prompt": "This is the first time I ___ sushi.",
+          "options": [
+            "eat",
+            "have eaten",
+            "ate",
+            "am eating"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "After “this is the first time”, use the present perfect. French uses the present here.",
+            "fr": "Après « this is the first time », le present perfect. Le français met le présent."
+          },
+          "examples": [
+            "It's the first time I've been to Japan.",
+            "This is the second time she's called today."
+          ]
+        },
+        {
+          "id": "past-5",
+          "prompt": "When I arrived, the meeting ___.",
+          "options": [
+            "already started",
+            "had already started",
+            "has already started",
+            "already starts"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "An action before another past action takes the past perfect: had + past participle.",
+            "fr": "Une action antérieure à une autre action passée : plus-que-parfait, had + participe."
+          },
+          "examples": [
+            "By the time we got there, the store had closed.",
+            "I realized I had left my phone at home."
+          ]
+        },
+        {
+          "id": "past-6",
+          "prompt": "I ___ for this company for three years now.",
+          "options": [
+            "work",
+            "am working",
+            "worked",
+            "have been working"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "An action that started in the past and is still going on, with for, since or how long: present perfect continuous.",
+            "fr": "Une action commencée dans le passé et toujours en cours, avec for, since ou how long : present perfect continu."
+          },
+          "examples": [
+            "How long have you been waiting?",
+            "I've been studying English for years."
+          ]
+        },
+        {
+          "id": "past-7",
+          "prompt": "___ you ever been to New York?",
+          "options": [
+            "Did",
+            "Have",
+            "Were",
+            "Are"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "With ever (at any time up to now), use the present perfect: Have you ever been…? Been is used for a place you went to and came back from.",
+            "fr": "Avec ever (à un moment de ta vie jusqu'ici), le present perfect : Have you ever been…? Been, pour un lieu où l'on est allé et dont on est revenu."
+          },
+          "examples": [
+            "Have you ever worked with a remote team?",
+            "I've never seen snow in April."
+          ]
+        },
+        {
+          "id": "past-8",
+          "prompt": "I ___ smoke, but I stopped five years ago.",
+          "options": [
+            "was used to",
+            "used to",
+            "use to",
+            "am used to"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Used to + base form: a past habit that is over. Be used to + -ing means be accustomed to.",
+            "fr": "Used to + base verbale : une habitude passée, terminée. Be used to + -ing veut dire être habitué à."
+          },
+          "examples": [
+            "We used to live in a small town.",
+            "I didn't use to like coffee."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "skill": "grammar",
+      "title": {
+        "fr": "Questions et ordre des mots",
+        "en": "Questions and word order"
+      },
+      "about": "What do you think…?, Could you tell me where…?, Is it worth it?",
+      "questions": [
+        {
+          "id": "questions-1",
+          "prompt": "Which decisions ___ to make?",
+          "options": [
+            "I have",
+            "do I have",
+            "have I",
+            "I do have"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "In a question, do or does comes before the subject: Which decisions do I have to make? Never “Which decisions I have…”.",
+            "fr": "Dans une question, do ou does passe devant le sujet : Which decisions do I have to make? Jamais « Which decisions I have… »."
+          },
+          "examples": [
+            "What do you need from me?",
+            "Where does she work?"
+          ]
+        },
+        {
+          "id": "questions-2",
+          "prompt": "Could you tell me where ___?",
+          "options": [
+            "is the station",
+            "the station does",
+            "does the station is",
+            "the station is"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "In an indirect question (Could you tell me…, Do you know…), the word order goes back to normal: where the station is.",
+            "fr": "Dans une question indirecte (Could you tell me…, Do you know…), l'ordre redevient normal : where the station is."
+          },
+          "examples": [
+            "Do you know what time it starts?",
+            "Can you tell me how much it costs?"
+          ]
+        },
+        {
+          "id": "questions-3",
+          "prompt": "So ___ worth it?",
+          "options": [
+            "does it",
+            "is it",
+            "it is",
+            "it does"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Worth goes with be: It's worth it, Is it worth it? Never “does it worth”.",
+            "fr": "Worth se construit avec be : It's worth it, Is it worth it? Jamais « does it worth »."
+          },
+          "examples": [
+            "Is it worth the money?",
+            "It's not worth arguing about."
+          ]
+        },
+        {
+          "id": "questions-4",
+          "prompt": "Who ___ the meeting for tomorrow?",
+          "options": [
+            "organized",
+            "did organize",
+            "does organize",
+            "organizing"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "When who or what is the subject, there is no do: Who called? What happened? Who organized the meeting?",
+            "fr": "Quand who ou what est le sujet, pas de do : Who called? What happened? Who organized the meeting?"
+          },
+          "examples": [
+            "Who wrote this report?",
+            "What happened at the meeting?"
+          ]
+        },
+        {
+          "id": "questions-5",
+          "prompt": "You're coming tomorrow, ___?",
+          "options": [
+            "isn't it",
+            "aren't you",
+            "don't you",
+            "won't you"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "A question tag repeats the auxiliary of the sentence, in the opposite form: You're coming, aren't you? She can drive, can't she?",
+            "fr": "Le question tag reprend l'auxiliaire de la phrase, à la forme inverse : You're coming, aren't you? She can drive, can't she?"
+          },
+          "examples": [
+            "It's a nice day, isn't it?",
+            "You haven't seen my phone, have you?"
+          ]
+        },
+        {
+          "id": "questions-6",
+          "prompt": "She ___ German.",
+          "options": [
+            "also speaks",
+            "speaks also",
+            "also is speaking",
+            "is also speak"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Also, always, often and already go before the main verb, but after be: She also speaks German; she is also fluent.",
+            "fr": "Also, always, often et already se placent devant le verbe principal, mais après be : She also speaks German ; she is also fluent."
+          },
+          "examples": [
+            "I also want more examples.",
+            "We often work from home."
+          ]
+        },
+        {
+          "id": "questions-7",
+          "prompt": "How long ___ to get there?",
+          "options": [
+            "it takes",
+            "does it take",
+            "it does take",
+            "takes it"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "How long, how much and how often are followed by do or does + subject + verb: How long does it take?",
+            "fr": "How long, how much et how often sont suivis de do ou does + sujet + verbe : How long does it take?"
+          },
+          "examples": [
+            "How much does it cost?",
+            "How often do you go to the gym?"
+          ]
+        },
+        {
+          "id": "questions-8",
+          "prompt": "I wonder why ___ so late.",
+          "options": [
+            "is he",
+            "he does be",
+            "does he",
+            "he is"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "After I wonder, I don't know or I'd like to know, no question word order: I wonder why he is late.",
+            "fr": "Après I wonder, I don't know ou I'd like to know, pas d'ordre interrogatif : I wonder why he is late."
+          },
+          "examples": [
+            "I don't know where she lives.",
+            "I'd like to know what you think."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passive",
+      "skill": "grammar",
+      "title": {
+        "fr": "Passif",
+        "en": "Passive"
+      },
+      "about": "It was built in…, It's being written, I had my car repaired",
+      "questions": [
+        {
+          "id": "passive-1",
+          "prompt": "The bridge ___ in 1887.",
+          "options": [
+            "built",
+            "was built",
+            "has built",
+            "was building"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Passive = be + past participle. A finished time takes the past simple of be: was built in 1887.",
+            "fr": "Passif = be + participe passé. Un moment terminé demande le prétérit de be : was built in 1887."
+          },
+          "examples": [
+            "The company was founded in 2010.",
+            "These photos were taken in Japan."
+          ]
+        },
+        {
+          "id": "passive-2",
+          "prompt": "The report ___ right now; you'll have it by noon.",
+          "options": [
+            "is writing",
+            "is being written",
+            "has written",
+            "writes"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "A passive action in progress: is being + past participle.",
+            "fr": "Un passif en cours : is being + participe passé."
+          },
+          "examples": [
+            "The office is being renovated.",
+            "Your order is being prepared."
+          ]
+        },
+        {
+          "id": "passive-3",
+          "prompt": "I had my car ___ last month.",
+          "options": [
+            "repair",
+            "repaired",
+            "repairing",
+            "to repair"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Have something done: someone else does it for you. Have + object + past participle.",
+            "fr": "Have something done : quelqu'un d'autre le fait pour toi. Have + objet + participe passé."
+          },
+          "examples": [
+            "I'm having my hair cut tomorrow.",
+            "We had the house painted."
+          ]
+        },
+        {
+          "id": "passive-4",
+          "prompt": "The meeting ___ until Friday.",
+          "options": [
+            "has been postponed",
+            "has postponed",
+            "is postponing",
+            "postponed"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "A recent change with a result now: present perfect passive, has been + past participle.",
+            "fr": "Un changement récent, avec un résultat présent : present perfect passif, has been + participe passé."
+          },
+          "examples": [
+            "Your password has been changed.",
+            "The flight has been canceled."
+          ]
+        },
+        {
+          "id": "passive-5",
+          "prompt": "He ___ to be the best designer in the company.",
+          "options": [
+            "says",
+            "is saying",
+            "is said",
+            "said"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Be said, thought or believed + to: what people say about someone. He is said to be… = People say he is…",
+            "fr": "Be said, thought ou believed + to : ce que l'on dit de quelqu'un. He is said to be… = On dit qu'il est…"
+          },
+          "examples": [
+            "She is thought to be the favorite.",
+            "The app is believed to have a million users."
+          ]
+        },
+        {
+          "id": "passive-6",
+          "prompt": "All the files must ___ before Friday.",
+          "options": [
+            "send",
+            "sending",
+            "been sent",
+            "be sent"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "After a modal (must, can, should, will), the passive is be + past participle: must be sent.",
+            "fr": "Après un modal (must, can, should, will), le passif est be + participe passé : must be sent."
+          },
+          "examples": [
+            "This can be done later.",
+            "Passwords should be changed regularly."
+          ]
+        },
+        {
+          "id": "passive-7",
+          "prompt": "Where ___ this photo taken?",
+          "options": [
+            "did",
+            "is being",
+            "has",
+            "was"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "A question in the passive: was or were + subject + past participle: Where was this photo taken?",
+            "fr": "Une question au passif : was ou were + sujet + participe passé : Where was this photo taken?"
+          },
+          "examples": [
+            "When was the company founded?",
+            "Were you invited to the party?"
+          ]
+        },
+        {
+          "id": "passive-8",
+          "prompt": "I was ___ a promotion last year.",
+          "options": [
+            "offer",
+            "to offer",
+            "offering",
+            "offered"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "With verbs that take a person and a thing (give, offer, send, tell), the person often becomes the subject: I was offered a job.",
+            "fr": "Avec les verbes qui prennent une personne et une chose (give, offer, send, tell), la personne devient souvent le sujet : I was offered a job."
+          },
+          "examples": [
+            "We were given two weeks to finish.",
+            "She was told the news by email."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb-patterns",
+      "skill": "grammar",
+      "title": {
+        "fr": "-ing ou to",
+        "en": "-ing or to"
+      },
+      "about": "Look forward to hearing, stop to buy, worth doing…",
+      "questions": [
+        {
+          "id": "verb-patterns-1",
+          "prompt": "I look forward to ___ from you.",
+          "options": [
+            "hear",
+            "heard",
+            "hearing",
+            "be hearing"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Look forward to + -ing: here to is a preposition, so the verb takes -ing.",
+            "fr": "Look forward to + -ing : ici to est une préposition, le verbe prend donc -ing."
+          },
+          "examples": [
+            "I'm looking forward to seeing you.",
+            "We look forward to working with you."
+          ]
+        },
+        {
+          "id": "verb-patterns-2",
+          "prompt": "She suggested ___ a break.",
+          "options": [
+            "to take",
+            "take",
+            "taking",
+            "took"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Suggest + -ing (or suggest that + subject). “Suggest to take” is a frequent mistake.",
+            "fr": "Suggest + -ing (ou suggest that + sujet). « Suggest to take » est une faute fréquente."
+          },
+          "examples": [
+            "He suggested meeting on Monday.",
+            "I suggest starting with the design."
+          ]
+        },
+        {
+          "id": "verb-patterns-3",
+          "prompt": "I'm used to ___ early.",
+          "options": [
+            "getting up",
+            "get up",
+            "got up",
+            "be getting up"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Be used to + -ing = be accustomed to. It's different from used to + base form, a past habit.",
+            "fr": "Be used to + -ing = être habitué à. À distinguer de used to + base verbale, une habitude passée."
+          },
+          "examples": [
+            "She's used to working with remote teams.",
+            "You'll get used to driving on the left."
+          ]
+        },
+        {
+          "id": "verb-patterns-4",
+          "prompt": "It's worth ___ the museum if you have time.",
+          "options": [
+            "visit",
+            "visited",
+            "to visit",
+            "visiting"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "It's worth + -ing: it's worth visiting, it's worth trying.",
+            "fr": "It's worth + -ing : it's worth visiting, it's worth trying."
+          },
+          "examples": [
+            "It's worth asking for a discount.",
+            "Is it worth upgrading to the new version?"
+          ]
+        },
+        {
+          "id": "verb-patterns-5",
+          "prompt": "On the way home, I stopped ___ some bread.",
+          "options": [
+            "buying",
+            "bought",
+            "buy",
+            "to buy"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Stop to do = stop in order to do something. Stop doing = no longer do it: I stopped smoking.",
+            "fr": "Stop to do = s'arrêter pour faire quelque chose. Stop doing = arrêter de le faire : I stopped smoking."
+          },
+          "examples": [
+            "We stopped to have lunch.",
+            "He stopped working at six."
+          ]
+        },
+        {
+          "id": "verb-patterns-6",
+          "prompt": "Remember ___ the door when you leave.",
+          "options": [
+            "locking",
+            "lock",
+            "to lock",
+            "locked"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Remember to do = don't forget to do (later). Remember doing = have a memory of it.",
+            "fr": "Remember to do = ne pas oublier de faire (plus tard). Remember doing = se souvenir de l'avoir fait."
+          },
+          "examples": [
+            "Remember to send me the file.",
+            "I remember meeting her in Paris."
+          ]
+        },
+        {
+          "id": "verb-patterns-7",
+          "prompt": "I can't afford ___ a new laptop right now.",
+          "options": [
+            "buying",
+            "buy",
+            "to buy",
+            "bought"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Afford, decide, manage, refuse and plan are followed by to + verb.",
+            "fr": "Afford, decide, manage, refuse et plan sont suivis de to + verbe."
+          },
+          "examples": [
+            "We decided to hire a designer.",
+            "She managed to finish on time."
+          ]
+        },
+        {
+          "id": "verb-patterns-8",
+          "prompt": "Would you mind ___ the window?",
+          "options": [
+            "to close",
+            "close",
+            "closing",
+            "closed"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Mind, avoid, enjoy, finish and keep are followed by -ing: Would you mind closing…?",
+            "fr": "Mind, avoid, enjoy, finish et keep sont suivis de -ing : Would you mind closing…?"
+          },
+          "examples": [
+            "I enjoy working with small teams.",
+            "Avoid using jargon in the email."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reported-speech",
+      "skill": "grammar",
+      "title": {
+        "fr": "Discours indirect",
+        "en": "Reported speech"
+      },
+      "about": "She told me that…, He asked me if…, explain to me…",
+      "questions": [
+        {
+          "id": "reported-speech-1",
+          "prompt": "She ___ me that she was leaving.",
+          "options": [
+            "said",
+            "explained",
+            "spoke",
+            "told"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Tell + person: she told me. Say without a person (or say to someone): she said that…",
+            "fr": "Tell + personne : she told me. Say sans personne (ou say to someone) : she said that…"
+          },
+          "examples": [
+            "He told us the meeting was canceled.",
+            "She said she was tired."
+          ]
+        },
+        {
+          "id": "reported-speech-2",
+          "prompt": "Yesterday, he said he ___ too tired to come.",
+          "options": [
+            "was",
+            "is",
+            "has been",
+            "be"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "In reported speech, the tense usually moves one step back: “I'm tired” becomes he said he was tired.",
+            "fr": "Au discours indirect, le temps recule en général d'un cran : « I'm tired » devient he said he was tired."
+          },
+          "examples": [
+            "She said she was working from home.",
+            "They told us they had already paid."
+          ]
+        },
+        {
+          "id": "reported-speech-3",
+          "prompt": "She asked me ___ I could help her.",
+          "options": [
+            "that",
+            "do",
+            "what",
+            "if"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "A yes-or-no question is reported with if or whether: She asked me if I could help.",
+            "fr": "Une question fermée se rapporte avec if ou whether : She asked me if I could help."
+          },
+          "examples": [
+            "He asked if we were ready.",
+            "I asked her whether she liked the design."
+          ]
+        },
+        {
+          "id": "reported-speech-4",
+          "prompt": "He asked me where ___.",
+          "options": [
+            "did I live",
+            "I did live",
+            "do I live",
+            "I lived"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Reported questions use normal word order, with no do: He asked me where I lived.",
+            "fr": "Une question rapportée garde l'ordre normal, sans do : He asked me where I lived."
+          },
+          "examples": [
+            "She asked me what I wanted.",
+            "They asked us how long we had been waiting."
+          ]
+        },
+        {
+          "id": "reported-speech-5",
+          "prompt": "My manager told me ___ the report again.",
+          "options": [
+            "to check",
+            "check",
+            "checking",
+            "that check"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Tell or ask + person + to + verb, for an order or a request: She told me to check it.",
+            "fr": "Tell ou ask + personne + to + verbe, pour un ordre ou une demande : She told me to check it."
+          },
+          "examples": [
+            "He asked me to call him back.",
+            "They told us not to worry."
+          ]
+        },
+        {
+          "id": "reported-speech-6",
+          "prompt": "He ___ to help me with the slides.",
+          "options": [
+            "suggested",
+            "offered",
+            "told",
+            "said"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Offer, promise, refuse and agree are followed by to + verb: He offered to help.",
+            "fr": "Offer, promise, refuse et agree sont suivis de to + verbe : He offered to help."
+          },
+          "examples": [
+            "She promised to send it tonight.",
+            "They refused to pay."
+          ]
+        },
+        {
+          "id": "reported-speech-7",
+          "prompt": "Can you ___ me how it works?",
+          "options": [
+            "explain to",
+            "explain",
+            "say",
+            "tell to"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Explain something to someone: Can you explain to me how it works? Never “explain me”.",
+            "fr": "Explain something to someone : Can you explain to me how it works? Jamais « explain me »."
+          },
+          "examples": [
+            "Let me explain the plan to you.",
+            "She explained to us why it failed."
+          ]
+        },
+        {
+          "id": "reported-speech-8",
+          "prompt": "He apologized ___ late.",
+          "options": [
+            "for being",
+            "to be",
+            "being",
+            "of being"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Apologize for + -ing: he apologized for being late. Also thank someone for, accuse someone of.",
+            "fr": "Apologize for + -ing : he apologized for being late. De même thank someone for, accuse someone of."
+          },
+          "examples": [
+            "Thank you for helping me.",
+            "They accused him of lying."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Prépositions",
+        "en": "Prepositions"
+      },
+      "about": "On the server, depend on, good at, on Monday…",
+      "questions": [
+        {
+          "id": "prepositions-1",
+          "prompt": "The files are stored ___ the server.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "into"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "On for a server, a website, a platform or a screen: on the server, on LinkedIn, on page 3.",
+            "fr": "On pour un serveur, un site, une plateforme ou un écran : on the server, on LinkedIn, on page 3."
+          },
+          "examples": [
+            "I found it on their website.",
+            "Is she on Slack today?"
+          ]
+        },
+        {
+          "id": "prepositions-2",
+          "prompt": "The price depends ___ the number of users.",
+          "options": [
+            "of",
+            "at",
+            "from",
+            "on"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Depend on, never “depend of”, a translation of dépendre de.",
+            "fr": "Depend on, jamais « depend of », traduction de dépendre de."
+          },
+          "examples": [
+            "It depends on the weather.",
+            "We rely on our users' feedback."
+          ]
+        },
+        {
+          "id": "prepositions-3",
+          "prompt": "She's very good ___ explaining complex ideas.",
+          "options": [
+            "in",
+            "for",
+            "on",
+            "at"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Good at, bad at, better at: for skills. Good for means beneficial.",
+            "fr": "Good at, bad at, better at : pour une compétence. Good for veut dire bon pour (la santé…)."
+          },
+          "examples": [
+            "He's good at negotiating.",
+            "Walking is good for your health."
+          ]
+        },
+        {
+          "id": "prepositions-4",
+          "prompt": "I'll see you ___ Monday morning.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "the"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "On for days and dates (on Monday, on June 5), in for months and years, at for times (at 9).",
+            "fr": "On pour les jours et les dates (on Monday, on June 5), in pour les mois et les années, at pour l'heure (at 9)."
+          },
+          "examples": [
+            "The office is closed on Christmas Day.",
+            "Let's meet at 10 on Friday."
+          ]
+        },
+        {
+          "id": "prepositions-5",
+          "prompt": "We arrived ___ Paris late at night.",
+          "options": [
+            "in",
+            "at",
+            "to",
+            "on"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Arrive in a city or a country, arrive at a place (the airport, the office). Never “arrive to”.",
+            "fr": "Arrive in une ville ou un pays, arrive at un lieu (l'aéroport, le bureau). Jamais « arrive to »."
+          },
+          "examples": [
+            "We arrived at the hotel at midnight.",
+            "When did you arrive in Canada?"
+          ]
+        },
+        {
+          "id": "prepositions-6",
+          "prompt": "I'm interested ___ working abroad.",
+          "options": [
+            "in",
+            "for",
+            "on",
+            "by"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Interested in + noun or -ing.",
+            "fr": "Interested in + nom ou -ing."
+          },
+          "examples": [
+            "Are you interested in design?",
+            "She's interested in learning Spanish."
+          ]
+        },
+        {
+          "id": "prepositions-7",
+          "prompt": "I've been waiting ___ twenty minutes.",
+          "options": [
+            "for",
+            "since",
+            "during",
+            "from"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "For + a length of time (for twenty minutes); since + a starting point (since 9 o'clock). During answers “when?”, not “how long?”.",
+            "fr": "For + une durée (for twenty minutes) ; since + un point de départ (since 9 o'clock). During répond à « quand ? », pas à « combien de temps ? »."
+          },
+          "examples": [
+            "I've lived here for five years.",
+            "It rained during the night."
+          ]
+        },
+        {
+          "id": "prepositions-8",
+          "prompt": "Congratulations ___ your new job!",
+          "options": [
+            "for",
+            "on",
+            "about",
+            "to"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Congratulations on, never “for”: Congratulations on your promotion!",
+            "fr": "Congratulations on, jamais « for » : Congratulations on your promotion!"
+          },
+          "examples": [
+            "Congratulations on the launch!",
+            "I congratulated her on her award."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "confusables",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Verbes à ne pas confondre",
+        "en": "Easily confused verbs"
+      },
+      "about": "Leave or let, say or tell, borrow or lend, make or do…",
+      "questions": [
+        {
+          "id": "confusables-1",
+          "prompt": "Let's ___ the cover as it is.",
+          "options": [
+            "leave",
+            "let",
+            "keep up",
+            "stay"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Leave = not change, or go away: leave it as it is. Let = allow: let me know.",
+            "fr": "Leave = ne pas toucher, ou partir : leave it as it is. Let = permettre : let me know."
+          },
+          "examples": [
+            "Leave the door open, please.",
+            "Let me check my calendar."
+          ]
+        },
+        {
+          "id": "confusables-2",
+          "prompt": "Could you ___ me your charger for an hour?",
+          "options": [
+            "borrow",
+            "lend",
+            "rent",
+            "give back"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "Lend = give for a while; borrow = take for a while. Can I borrow your charger? Could you lend me your charger?",
+            "fr": "Lend = prêter ; borrow = emprunter. Can I borrow your charger? Could you lend me your charger?"
+          },
+          "examples": [
+            "Can I borrow your pen?",
+            "The bank lent them $50,000."
+          ]
+        },
+        {
+          "id": "confusables-3",
+          "prompt": "She ___ a lot of progress this year.",
+          "options": [
+            "did",
+            "took",
+            "made",
+            "had"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Make progress, a mistake, a decision, an effort. Do your best, a job, your homework, business.",
+            "fr": "Make progress, a mistake, a decision, an effort. Do your best, a job, your homework, business."
+          },
+          "examples": [
+            "I made a mistake in the invoice.",
+            "Let's do business together."
+          ]
+        },
+        {
+          "id": "confusables-4",
+          "prompt": "Can you ___ me what happened?",
+          "options": [
+            "say",
+            "speak",
+            "tell",
+            "talk"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Tell + person: tell me. Say + words: say hello, say that…",
+            "fr": "Tell + personne : tell me. Say + des mots : say hello, say that…"
+          },
+          "examples": [
+            "Tell me more about the project.",
+            "What did she say?"
+          ]
+        },
+        {
+          "id": "confusables-5",
+          "prompt": "Prices ___ by 10% last year.",
+          "options": [
+            "raised",
+            "risen",
+            "arose",
+            "rose"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Rise (rose, risen) = go up, with no object. Raise (raised) = lift or increase something: raise prices.",
+            "fr": "Rise (rose, risen) = monter, sans complément. Raise (raised) = lever ou augmenter quelque chose : raise prices."
+          },
+          "examples": [
+            "The sun rises at seven.",
+            "They raised the price of the subscription."
+          ]
+        },
+        {
+          "id": "confusables-6",
+          "prompt": "Can you ___ some coffee when you come to the office?",
+          "options": [
+            "take",
+            "lead",
+            "bring",
+            "wear"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Bring = toward the speaker (come here with it); take = away from the speaker.",
+            "fr": "Bring = vers celui qui parle (apporter) ; take = loin de celui qui parle (emporter)."
+          },
+          "examples": [
+            "Can you bring the slides to the meeting?",
+            "Don't forget to take your keys."
+          ]
+        },
+        {
+          "id": "confusables-7",
+          "prompt": "This shirt doesn't ___ me: it's too small.",
+          "options": [
+            "suit",
+            "match",
+            "fit",
+            "go"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Fit = be the right size. Suit = look good on someone (color, style). Match = go well together.",
+            "fr": "Fit = être à la bonne taille. Suit = aller bien à quelqu'un (couleur, style). Match = aller ensemble."
+          },
+          "examples": [
+            "These shoes don't fit; I need a bigger size.",
+            "Blue really suits you."
+          ]
+        },
+        {
+          "id": "confusables-8",
+          "prompt": "Can you ___ me to call the bank?",
+          "options": [
+            "remind",
+            "remember",
+            "recall",
+            "memorize"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Remind someone to do something = help them not forget. Remember = keep in your own memory.",
+            "fr": "Remind someone to do something = rappeler à quelqu'un de faire. Remember = se souvenir soi-même."
+          },
+          "examples": [
+            "Remind me to send the invoice.",
+            "I can't remember her name."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "articles",
+      "skill": "vocabulary",
+      "title": {
+        "fr": "Articles et quantités",
+        "en": "Articles and quantifiers"
+      },
+      "about": "Information, advice, a few, fewer, most of…",
+      "questions": [
+        {
+          "id": "articles-1",
+          "prompt": "Can you give me some ___ about the job?",
+          "options": [
+            "information",
+            "informations",
+            "an information",
+            "the informations"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "Information, advice, feedback, news and furniture are uncountable: no -s, no a. Say a piece of advice.",
+            "fr": "Information, advice, feedback, news et furniture sont indénombrables : pas de -s, pas de a. On dit a piece of advice."
+          },
+          "examples": [
+            "Thanks for your feedback.",
+            "She gave me some good advice."
+          ]
+        },
+        {
+          "id": "articles-2",
+          "prompt": "___ is too short to work with people you don't like.",
+          "options": [
+            "Life",
+            "The life",
+            "A life",
+            "Lives"
+          ],
+          "answer": 0,
+          "why": {
+            "en": "No article for general ideas: Life is short, Money isn't everything. French uses le or la here.",
+            "fr": "Pas d'article pour une idée générale : Life is short, Money isn't everything. Le français met le ou la."
+          },
+          "examples": [
+            "Time is money.",
+            "People love good design."
+          ]
+        },
+        {
+          "id": "articles-3",
+          "prompt": "Don't worry, it'll only take ___ minutes.",
+          "options": [
+            "a little",
+            "few",
+            "a few",
+            "little"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "A few (with countable nouns) = some; few = almost none. A little and little work the same way with uncountables (a little time).",
+            "fr": "A few (dénombrable) = quelques ; few = presque aucun. A little et little, même chose avec l'indénombrable (a little time)."
+          },
+          "examples": [
+            "Can I ask you a few questions?",
+            "We have a little time left."
+          ]
+        },
+        {
+          "id": "articles-4",
+          "prompt": "We need ___ meetings and more focus time.",
+          "options": [
+            "less",
+            "little",
+            "fewer",
+            "lower"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Fewer with countable nouns (fewer meetings), less with uncountable ones (less time).",
+            "fr": "Fewer avec le dénombrable (fewer meetings), less avec l'indénombrable (less time)."
+          },
+          "examples": [
+            "Fewer people came this year.",
+            "I'd like to spend less time on email."
+          ]
+        },
+        {
+          "id": "articles-5",
+          "prompt": "How ___ money do we have left?",
+          "options": [
+            "many",
+            "lot",
+            "much",
+            "few"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "How much + uncountable (money, time), how many + plural (people, days).",
+            "fr": "How much + indénombrable (money, time), how many + pluriel (people, days)."
+          },
+          "examples": [
+            "How many people are coming?",
+            "How much time do you need?"
+          ]
+        },
+        {
+          "id": "articles-6",
+          "prompt": "It was ___ honest mistake.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "one"
+          ],
+          "answer": 1,
+          "why": {
+            "en": "A or an depends on the sound, not the letter: an hour, an honest mistake, but a UX designer, a university.",
+            "fr": "A ou an dépend du son, pas de la lettre : an hour, an honest mistake, mais a UX designer, a university."
+          },
+          "examples": [
+            "It took us an hour.",
+            "He's a UX designer at a university."
+          ]
+        },
+        {
+          "id": "articles-7",
+          "prompt": "___ my colleagues work remotely.",
+          "options": [
+            "Majority of",
+            "Most",
+            "The most of",
+            "Most of"
+          ],
+          "answer": 3,
+          "why": {
+            "en": "Most + noun for people or things in general (most people); most of + the, my, these… for a specific group (most of my colleagues). Never “the most of”.",
+            "fr": "Most + nom pour une généralité (most people) ; most of + the, my, these… pour un groupe précis (most of my colleagues). Jamais « the most of »."
+          },
+          "examples": [
+            "Most people prefer email.",
+            "Most of the team works remotely."
+          ]
+        },
+        {
+          "id": "articles-8",
+          "prompt": "There isn't ___ milk left.",
+          "options": [
+            "some",
+            "no",
+            "any",
+            "none"
+          ],
+          "answer": 2,
+          "why": {
+            "en": "Any in negative sentences and most questions: there isn't any milk. Some in positive sentences and offers: Would you like some coffee?",
+            "fr": "Any dans les phrases négatives et la plupart des questions : there isn't any milk. Some à l'affirmative et pour proposer : Would you like some coffee?"
+          },
+          "examples": [
+            "Do you have any questions?",
+            "I need some help with this."
+          ]
+        }
+      ]
+    }
+  ]
+}

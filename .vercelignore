@@ -1,0 +1,6 @@
+data/progress.json
+data/progress.json.tmp
+data/source
+.env*.local
+data/sources
+data/translations-frwiktionary.json

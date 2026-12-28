@@ -1,0 +1,28 @@
+// Cloudflare Worker for Fluo, served on fluo.day only (decision of 27/11/2026). Pushing main deploys it (27/12/2026).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Renamed from english-lessons on 19/12/2026 (in the dashboard first, secrets and fluo.day kept). The R2 bucket
+  // keeps its old name: a bucket cannot be renamed, and no one sees it.
+  "name": "fluo",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "fluo.day", "custom_domain": true },
+    // For previews only (27/12/2026): <branch>.previews.fluo.day. "enabled": false keeps the real site off this address.
+    { "pattern": "previews.fluo.day", "custom_domain": true, "previews_enabled": true, "enabled": false }
+  ],
+  "r2_buckets": [{ "binding": "PROGRESS", "bucket_name": "english-lessons-progress" }],
+  // database_id: replaced by a placeholder in this public copy.
+  "d1_databases": [{ "binding": "DB", "database_name": "fluo-accounts", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }],
+  "vars": { "MAIL_FROM": "Fluo <hello@fluo.day>" },
+  // Every pushed branch gets a preview link (27/12/2026). A preview inherits nothing from the settings above: no
+  // database, no bucket, no key. Never add d1_databases or r2_buckets here: real answers must stay out of reach.
+  // preview_urls stays off: the same switch gives previews an address on workers.dev, and gives each version of fluo.day
+  // a second public address, on the real database. That is why previews have their own domain, above.
+  "preview_urls": false,
+  "previews": { "vars": { "PREVIEW": "1" } }
+}

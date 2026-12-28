@@ -1,0 +1,120 @@
+{
+  "words": [
+    {
+      "word": "afraid",
+      "band": 1
+    },
+    {
+      "word": "awake",
+      "band": 2
+    },
+    {
+      "word": "absence",
+      "band": 3
+    }
+  ],
+  "library": {
+    "families": [
+      {
+        "id": "attitude",
+        "label": "Exprimer une attitude",
+        "description": "Ce qu'on pense et ce qu'on ressent : accord, doute, excuses, émotions."
+      },
+      {
+        "id": "repair",
+        "label": "Réparer la communication",
+        "description": "Pour se comprendre quand ça coince : faire répéter, vérifier, chercher un mot, régler le son."
+      }
+    ],
+    "acts": [
+      {
+        "id": "agree",
+        "family": "attitude",
+        "label": "Être d'accord",
+        "description": "Pour dire que tu es d'accord, du simple « ça marche » à l'adhésion complète."
+      },
+      {
+        "id": "call-audio",
+        "family": "repair",
+        "label": "Son et connexion en visio",
+        "description": "Les soucis de son, de micro et de connexion en visio."
+      }
+    ],
+    "situations": [
+      {
+        "id": "meeting",
+        "label": "Réunion",
+        "description": "Ce qui se dit en réunion, de l'ouverture au tour de table jusqu'aux prochaines étapes.",
+        "shelf": "formal-discussion"
+      },
+      {
+        "id": "user-test",
+        "label": "Test utilisateur",
+        "description": "Ce que dit l'animateur d'un test, et ce que répond le participant.",
+        "shelf": "interview"
+      },
+      {
+        "id": "small-talk",
+        "label": "Small talk",
+        "description": "Les petites conversations du quotidien : le week-end, la météo, le boulot, les au revoir.",
+        "shelf": "conversation"
+      },
+      {
+        "id": "job-interview",
+        "label": "Entretien d'embauche",
+        "description": "Les questions du recruteur et du manager, tes réponses et tes questions, du premier appel jusqu'à l'offre.",
+        "shelf": "interview"
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p0129",
+        "en": "Yeah, exactly.",
+        "fr": "Oui, exactement.",
+        "family": "attitude",
+        "act": "agree",
+        "rank": 43,
+        "actRank": 5,
+        "in": [
+          {
+            "situation": "meeting",
+            "rank": 18
+          },
+          {
+            "situation": "small-talk",
+            "rank": 37
+          }
+        ],
+        "source": "claude"
+      },
+      {
+        "id": "p0004",
+        "en": "Can you hear me?",
+        "fr": "Tu m'entends ?",
+        "family": "repair",
+        "act": "call-audio",
+        "rank": 4,
+        "actRank": 1,
+        "in": [
+          {
+            "situation": "meeting",
+            "rank": 1
+          },
+          {
+            "situation": "user-test",
+            "rank": 2,
+            "who": "say",
+            "fr": "Vous m'entendez ?"
+          },
+          {
+            "situation": "job-interview",
+            "rank": 1,
+            "who": "hear",
+            "fr": "Vous m'entendez ?"
+          }
+        ],
+        "source": "claude"
+      }
+    ]
+  }
+}

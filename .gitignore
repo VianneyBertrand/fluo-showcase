@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+data/progress.json.tmp
+data/local/
+dist/
+web/dist-storybook/
+.vercel
+.env*.local
+.wrangler/
+.dev.vars
+data/owner.json
+data/progress.json

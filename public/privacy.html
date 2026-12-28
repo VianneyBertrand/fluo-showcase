@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Fluo</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6.5 11.5h24.2l-4 15H2.4z' fill='%23f4f03c'/%3E%3Cpath d='M22 6.6h-2.4a4.2 4.2 0 0 0-4.2 4.2V27M10 15.4h10' fill='none' stroke='%231b1b18' stroke-width='4.4'/%3E%3C/svg%3E">
+  <link rel="preload" href="/fonts/bricolage-grotesque-v10-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts.css">
+  <style>
+    /* The few variables of style.css this page needs (same names, same values). */
+    :root {
+      --paper: #ffffff;
+      --ink: #1b1b18;
+      --muted: #6c6c64;
+      --rule: #e9e9e4;
+      --fluo: #f4f03c;
+      --sans: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #191918; --ink: #ecece6; --muted: #9d9d94; --rule: #2c2c2a; --fluo: #ece83a; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+    main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+    .logo { display: inline-block; position: relative; z-index: 0; font: 800 25px/1 var(--sans); letter-spacing: -0.045em; color: #1b1b18; text-decoration: none; }
+    .logo::before { content: ''; position: absolute; z-index: -1; inset: 0.02em -0.26em -0.06em -0.22em; background: var(--fluo); transform: skewX(-11deg) rotate(-2deg); }
+    section:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+    .back { display: block; margin: 28px 0 0; color: var(--muted); }
+    section { margin: 40px 0 0; padding-top: 32px; border-top: 1px solid var(--rule); }
+    h1 { margin: 24px 0 0; font: 700 28px/1.2 var(--sans); letter-spacing: -0.02em; }
+    h2 { margin: 24px 0 4px; font: 700 15px/1.4 var(--sans); }
+    p { margin: 0 0 8px; }
+    a { color: var(--ink); text-underline-offset: 3px; }
+    .lead { color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <a class="logo" href="/" aria-label="Fluo">fluo</a>
+
+  <section lang="en">
+    <a class="back" href="/">Back to Fluo</a>
+    <h1>Privacy</h1>
+    <p class="lead">Fluo is made by Vianney. This page says what the app keeps about you.</p>
+
+    <h2>What is kept</h2>
+    <p>If you create an account: your e-mail address; your answers (which words and phrases you read, highlighted or learned, with their dates); the date your account was created and the date of your last visit. For each account, an anonymous record of the date it was created and whether it came back is kept, without any e-mail address, even after the account is deleted, to count how many people come back.</p>
+
+    <h2>Why</h2>
+    <p>To let you sign in with a link, and to find your answers again on every device.</p>
+
+    <h2>How long</h2>
+    <p>Until you delete your account. A sign-in link expires after 15 minutes.</p>
+    <p>When a sign-in link is requested, the address and the IP address of the request are kept for one hour to limit abuse, and a link that was not used is erased the day after it expires.</p>
+
+    <h2>Who handles it</h2>
+    <p>Cloudflare hosts the site and stores the data. Resend sends the sign-in e-mail, so it receives your address and the link. Nobody else: no advertising, no third-party analytics.</p>
+
+    <h2>Cookies</h2>
+    <p>One cookie only, <code>fluo_session</code>, needed to keep you signed in. There is no other cookie, so there is no cookie banner.</p>
+
+    <h2>Without an account</h2>
+    <p>Your answers stay in your browser (localStorage) and are never sent anywhere.</p>
+
+    <h2>Delete everything</h2>
+    <p>Choose “Delete my account” in the Account menu of the app. Your e-mail address and your answers are erased.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:hello@fluo.day">hello@fluo.day</a></p>
+  </section>
+
+  <section lang="fr">
+    <a class="back" href="/">Retour à Fluo</a>
+    <h1>Confidentialité</h1>
+    <p class="lead">Fluo est fait par Vianney. Cette page dit ce que l’appli garde sur toi.</p>
+
+    <h2>Ce qui est gardé</h2>
+    <p>Si tu crées un compte : ton adresse e-mail ; tes réponses (quels mots et expressions tu as lus, surlignés ou appris, avec leurs dates) ; la date de création du compte et celle de ta dernière visite. Pour chaque compte, une trace anonyme de sa date de création et de son retour éventuel est aussi gardée, sans aucune adresse e-mail, même après la suppression du compte, pour compter combien de personnes reviennent.</p>
+
+    <h2>Pourquoi</h2>
+    <p>Pour te connecter avec un lien, et retrouver tes réponses sur chaque appareil.</p>
+
+    <h2>Combien de temps</h2>
+    <p>Jusqu’à la suppression de ton compte. Un lien de connexion expire au bout de 15 minutes.</p>
+    <p>Quand un lien de connexion est demandé, l’adresse et l’adresse IP de la demande sont gardées une heure pour limiter les abus, et un lien qui n’a pas servi est effacé le lendemain de son expiration.</p>
+
+    <h2>Qui s’en occupe</h2>
+    <p>Cloudflare héberge le site et conserve les données. Resend envoie l’e-mail de connexion : il reçoit donc ton adresse et le lien. Personne d’autre : pas de publicité, pas de mesure d’audience tierce.</p>
+
+    <h2>Cookies</h2>
+    <p>Un seul cookie, <code>fluo_session</code>, nécessaire pour rester connecté. Il n’y en a pas d’autre, donc pas de bandeau de cookies.</p>
+
+    <h2>Sans compte</h2>
+    <p>Tes réponses restent dans ton navigateur (localStorage) et ne sont jamais envoyées.</p>
+
+    <h2>Tout supprimer</h2>
+    <p>Choisis « Supprimer mon compte » dans le menu Compte de l’appli. Ton adresse e-mail et tes réponses sont effacées.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:hello@fluo.day">hello@fluo.day</a></p>
+  </section>
+</main>
+</body>
+</html>
